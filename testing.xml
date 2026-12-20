@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      <class name="com.smytten.tests.BaseTest"/>
+       <class name="com.smytten.tests.HomePageTest"/>
+
+            <class name="com.smytten.tests.ShopPageTest"/>
+
+            <class name="com.smytten.tests.SearchTest"/>
+
+            <class name="com.smytten.tests.NavigationTest"/>
+            
+            <class name="com.smytten.tests.SearchValidationTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
